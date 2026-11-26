@@ -1374,8 +1374,8 @@ class ClientController extends Controller
             CURLOPT_TIMEOUT        => 30,
             CURLOPT_HTTP_VERSION   => CURL_HTTP_VERSION_1_1,
             CURLOPT_CUSTOMREQUEST  => 'POST',
-            CURLOPT_SSL_VERIFYPEER => false,
-            CURLOPT_SSL_VERIFYHOST => 0,
+            CURLOPT_SSL_VERIFYPEER => true,
+            CURLOPT_SSL_VERIFYHOST => 2,
             CURLOPT_POSTFIELDS     => [
                 'grant_type' => 'password',
                 'scope'      => 'openid',
@@ -1405,8 +1405,8 @@ class ClientController extends Controller
             CURLOPT_FOLLOWLOCATION => true,
             CURLOPT_HTTP_VERSION   => CURL_HTTP_VERSION_1_1,
             CURLOPT_CUSTOMREQUEST  => 'POST',
-            CURLOPT_SSL_VERIFYPEER => false,
-            CURLOPT_SSL_VERIFYHOST => 0,
+            CURLOPT_SSL_VERIFYPEER => true,
+            CURLOPT_SSL_VERIFYHOST => 2,
             CURLOPT_POSTFIELDS     => '{"accessLevel":"view"}',
             CURLOPT_HTTPHEADER     => [
                 'Authorization: ' . $embeddedToken,
@@ -1439,8 +1439,8 @@ class ClientController extends Controller
             CURLOPT_FOLLOWLOCATION => true,
             CURLOPT_HTTP_VERSION   => CURL_HTTP_VERSION_1_1,
             CURLOPT_CUSTOMREQUEST  => 'POST',
-            CURLOPT_SSL_VERIFYPEER => false,
-            CURLOPT_SSL_VERIFYHOST => 0,
+            CURLOPT_SSL_VERIFYPEER => true,
+            CURLOPT_SSL_VERIFYHOST => 2,
             CURLOPT_POSTFIELDS     => '{"accessLevel":"view"}',
             CURLOPT_HTTPHEADER     => [
                 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6Im5PbzNaRHJPRFhFSzFqS1doWHNsSFJfS1hFZyIsImtpZCI6Im5PbzNaRHJPRFhFSzFqS1doWHNsSFJfS1hFZyJ9.eyJhdWQiOiJodHRwczovL2FuYWx5c2lzLndpbmRvd3MubmV0L3Bvd2VyYmkvYXBpIiwiaXNzIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvMzk5MTQxOTgtMGFlNS00NTEzLThjZDYtNGU2MTRmNjBhOTI3LyIsImlhdCI6MTYxNjM3OTY3NSwibmJmIjoxNjE2Mzc5Njc1LCJleHAiOjE2MTYzODM1NzUsImFjY3QiOjAsImFjciI6IjEiLCJhaW8iOiJFMlpnWUpob2JadFYwOVQ2d2ZQeWN2K3Q4UldadHN2K2F3V2xQMXV3dVU1NXJlS2VxZE1CIiwiYW1yIjpbInB3ZCJdLCJhcHBpZCI6IjdmNTlhNzczLTJlYWYtNDI5Yy1hMDU5LTUwZmM1YmIyOGI0NCIsImFwcGlkYWNyIjoiMiIsImdpdmVuX25hbWUiOiJBZG1pbmlzdHJhZG9yIiwiaXBhZGRyIjoiMTgxLjE5OS4xMi4yMzEiLCJuYW1lIjoiQWRtaW5pc3RyYWRvciIsIm9pZCI6ImUyY2FmYzA2LWFlODYtNDU0ZS1iOThhLTViZjcxOGY0MTZkZiIsInB1aWQiOiIxMDAzMjAwMTFCMTRGQTBFIiwicmgiOiIwLkFYMEFtRUdST2VVS0UwV00xazVoVDJDcEozT25XWC12THB4Q29GbFFfRnV5aTBSOUFPTS4iLCJzY3AiOiJ1c2VyX2ltcGVyc29uYXRpb24iLCJzdWIiOiJodFBRcF9SSWFjMXViQ3RiaFNZV0lHbWR1ekZ0QTVqMUh6NUpFOXdYQXhrIiwidGlkIjoiMzk5MTQxOTgtMGFlNS00NTEzLThjZDYtNGU2MTRmNjBhOTI3IiwidW5pcXVlX25hbWUiOiJhZG1pbmJ0YkB2ZXJpc2J0Yi5vbm1pY3Jvc29mdC5jb20iLCJ1cG4iOiJhZG1pbmJ0YkB2ZXJpc2J0Yi5vbm1pY3Jvc29mdC5jb20iLCJ1dGkiOiJtSFBkQ09sYzFFR2VfMHNkcXMyVEFBIiwidmVyIjoiMS4wIiwid2lkcyI6WyJiNzlmYmY0ZC0zZWY5LTQ2ODktODE0My03NmIxOTRlODU1MDkiXX0.gIvrbwwmZJ_3xtdk2Cx25Aoq6LDIfxmm5TzmIAnvd9OjW3GKnRtb9EUhP8o5CryDrgoJ-Mba2SSpoUXP6RjDnGllpkPxBDnKnhlHQNQvL2H12jnFSFtgf5CLSbPLLZyOn3su1hB-PGPD8BKL_hu2X5xVv14d1czPd1FkOKNtpJbatlikwgCs9VBA_Yh4IgINQdU84rWr41QDSeobLu6YzBs_ADaaIP-c2h7O_qCAhNS8psvrRUR7LWkUVpJyTKvUSAcu5EYLV4P6LNR_Ib7gdWhDLRirEubCxtjNvfNHOLDXFoFffi5XZLexL1HCeiO8ejVQA_dqaalWU7o06XaJ1w',
