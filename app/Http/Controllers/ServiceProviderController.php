@@ -169,7 +169,7 @@ class ServiceProviderController extends Controller
 
     public function getPlanificacion($id)
     {
-        $token = '123';
+        $token = '123'; 
         $url = '/planificacion/getPlanificacionPorOrdenServicio?idOrden=' . $id . '&token=' . $token;
         $response = Veris::call([
             'endpoint' => Veris::BASE_URL . $url,
